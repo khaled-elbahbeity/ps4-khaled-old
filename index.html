@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" manifest="cache.manifest">
+<head>
+<meta charset="utf-8">
+<title>المعلم خالد البهبيتي | PS4 9.00</title>
+<style>
+  body{margin:0;font-family:Arial,sans-serif;background:linear-gradient(160deg,#0b1026,#1b2a6b);color:#fff;text-align:center;min-height:100vh}
+  .wrap{padding:40px 20px}
+  img.photo{width:180px;height:180px;object-fit:cover;object-position:center 20%;border-radius:50%;border:5px solid #f5c542;box-shadow:0 0 30px rgba(245,197,66,.5)}
+  h1{font-size:44px;margin:18px 0 6px}
+  .sub{color:#cfd8ff;font-size:20px;margin-bottom:34px}
+  .btn{display:block;width:min(420px,90%);margin:14px auto;padding:18px;font-size:24px;font-weight:bold;color:#111;background:#f5c542;border:0;border-radius:16px;cursor:pointer}
+  .btn.blue{background:#3b82f6;color:#fff}
+  .btn.dark{background:#1f2937;color:#fff;border:1px solid #475569}
+  .note{color:#aab4e8;font-size:15px;margin-top:28px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="photo" src="khaled_cropped.jpg" alt="المعلم خالد البهبيتي">
+  <h1>المعلم خالد البهبيتي</h1>
+  <div class="sub">PS4 Jailbreak &bull; إصدار 9.00 &bull; GoldHEN</div>
+  <button class="btn" onclick="location.href='https://kameleonreloaded.github.io/900/'">تشغيل GoldHEN 9.00</button>
+  <button class="btn blue">تثبيت الألعاب PKG</button>
+  <button class="btn dark">الإعدادات</button>
+  <div class="note" id="cacheStatus">الكاش: افتح الصفحة مرة بالنت عشان تتحفظ على الجهاز</div><div class="note">ما تحدثش الجهاز عن إصدار 9.00<br>التعديل بيتعمل من الأول بعد كل قفل كامل للجهاز</div>
+</div>
+<script>
+var c=window.applicationCache;
+function msg(t){var e=document.getElementById('cacheStatus'); if(e) e.textContent=t;}
+if(c){
+  c.addEventListener('downloading',function(){msg('جاري حفظ التعديل في الكاش... استنى');});
+  c.addEventListener('progress',function(e){msg('جاري الحفظ في الكاش: '+(e.loaded||'')+' / '+(e.total||''));});
+  c.addEventListener('cached',function(){msg('تمام، التعديل اتحفظ في الكاش. اقفل النت وافتح الصفحة من المحفوظة.');});
+  c.addEventListener('updateready',function(){msg('تمام، الكاش اتحدث واتحفظ.');});
+  c.addEventListener('error',function(){msg('حصل خطأ في الكاش، حدث الصفحة وحاول تاني.');});
+}
+</script>
+</body>
+</html>
